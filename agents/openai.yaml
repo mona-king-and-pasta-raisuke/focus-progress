@@ -1,0 +1,4 @@
+interface:
+  display_name: "Focus Progress"
+  short_description: "用 Roadmap、五格進度與明確 Human Action 追蹤工作"
+  default_prompt: "Use $focus-progress to show my persisted program position, current human review gate, safe AI lanes, exactly what I need to do now or that no action is needed, and the next human gate."
